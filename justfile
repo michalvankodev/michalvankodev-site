@@ -1,8 +1,11 @@
 port := env_var_or_default('PORT', '3080')
 
-# Tailwind in watch mode
+# Tailwind in watch mode. `--watch=always` is load-bearing: plain `--watch`
+# exits cleanly (code 0) the moment stdin reaches EOF, which is what happens
+# under `parallel` in `just dev` (stdin /dev/null) and any detached/agent
+# launch — the watcher dies right after the initial build with no error.
 tailwind:
-	npx @tailwindcss/cli -i ./styles/input.css -o ./styles/output.css --watch
+	npx @tailwindcss/cli -i ./styles/input.css -o ./styles/output.css --watch=always
 
 # Tailwind one-shot build (used in CI and prod export). Emits the fixed
 # styles/output.css (dev fallback) plus styles/output.<hash>.css which the

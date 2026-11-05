@@ -11,6 +11,9 @@ tags:
   - React
   - GraphQL
 featured: true
+responsibilities: >-
+  As the tech lead I guided the development team, owning the
+  architecture and the technical decisions across the platform.
 ---
 _The Expert_ is a digital platform that connects clients to
 interior designers around the world. For experts, it allows **managing** their

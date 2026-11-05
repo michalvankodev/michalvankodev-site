@@ -46,6 +46,18 @@
         {{project.body|parse_markdown|safe}}
       </section>
 
+      {# Portfolio-only responsibilities sub-section: muted continuation of the
+         description. `show_responsibilities` is set per including template. #}
+      {% if show_responsibilities %}
+      {% match project.metadata.responsibilities %}
+      {% when Some with (responsibilities) %}
+      <section class="text-sm text-slate-500 leading-relaxed mt-1">
+        {{responsibilities|parse_markdown|safe}}
+      </section>
+      {% when None %}
+      {% endmatch %}
+      {% endif %}
+
       <footer class="mt-2 flex flex-wrap gap-x-3 font-mono text-xs md:text-sm text-pink-950 lowercase">
         {% for tag in crate::projects::project_model::display_tags(project.metadata.classification, project.metadata.tags) %}
         <span>#{{tag|lower}}</span>

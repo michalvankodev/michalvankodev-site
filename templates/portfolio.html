@@ -151,6 +151,9 @@
     <h2 class="text-display-3">Skills</h2>
     <ul class="mt-4 grid grid-flow-row">
       <li>
+        {% call tc::talent_card("hexagon-nodes", "AI deployment", "Deploying AI to build, monitor and ease project delivery. Implementing a <strong>software factory</strong> of AI agents tailored to each project's needs, assisting developers, technical support and product owners alike.") %}{% endcall %}
+      </li>
+      <li>
         {% call tc::talent_card("code", "Web development", "Extensive expertise in creating performant, live web applications and websites.",) %}{% endcall %}
       </li>
       <li>
@@ -197,6 +200,7 @@
 </section>
 
 <section id="project-list-container" class="mt-12 md:mt-16 mb-12 md:mb-16">
+  {% set show_responsibilities = true %}
   <section id="project-list">
     <h2 class="text-display-3">Showcase</h2>
 

@@ -148,3 +148,10 @@ collections:
           required: false,
         }
       - { label: 'Featured', name: 'featured', widget: "boolean", default: false }
+      - {
+          label: 'Responsibilities',
+          name: 'responsibilities',
+          widget: 'markdown',
+          required: false,
+          hint: "Short description of your responsibilities in the project/team — shown on the portfolio page only",
+        }

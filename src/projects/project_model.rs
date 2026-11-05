@@ -9,6 +9,10 @@ pub struct ProjectMetadata {
     pub tags: Vec<String>,
     pub featured: bool,
     pub link: Option<String>,
+    /// Short first-person description of the author's responsibilities in the
+    /// project/team. Rendered only on the portfolio page (portfolio-only flag
+    /// in the including templates), not on the showcase or homepage.
+    pub responsibilities: Option<String>,
 }
 
 /// Projects are slugged `YYYY-MM-DD-title` — derive the year for
