@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <style type="text/css">
+    #p06 .p06-chev { stroke-dasharray: 100; animation: p06-draw 1s cubic-bezier(.45,0,.55,1) .2s both, p06-nudge 6s ease-in-out 2s infinite; }
+    #p06 .p06-under { animation: p06-slide .5s ease-out 1.15s both, p06-blink 1.1s linear 1.9s infinite, p06-exec 6s linear 2s infinite; }
+    #p06 .p06-tip { transform-box: fill-box; transform-origin: center; animation: p06-pop .35s cubic-bezier(.34,1.56,.64,1) 1.15s both, p06-tipcolor 6s linear 2s infinite; }
+    @keyframes p06-draw { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    @keyframes p06-slide { from { transform: translateX(-70px); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+    @keyframes p06-blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes p06-nudge { 0%, 30% { transform: translateX(0); } 33% { transform: translateX(6px); } 36%, 100% { transform: translateX(0); } }
+    @keyframes p06-exec {
+      0%, 30% { fill: #0b2746; }
+      33%, 36% { fill: #f342ca; }
+      40%, 100% { fill: #0b2746; }
+    }
+    @keyframes p06-tipcolor {
+      0%, 30% { fill: #f342ca; }
+      33%, 36% { fill: #1789e0; }
+      40%, 100% { fill: #f342ca; }
+    }
+    @keyframes p06-pop { from { transform: scale(0); } to { transform: scale(1); } }
+    @media (prefers-reduced-motion: reduce) {
+      #p06 * { animation: none !important; }
+    }
+  </style>
+  <g id="p06">
+    <path class="p06-chev" pathLength="100" d="M150 170 L290 268 L150 366" fill="none" stroke="#1789e0" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle class="p06-tip" cx="290" cy="268" r="12" fill="#f342ca"/>
+    <rect class="p06-under" x="320" y="336" width="180" height="44" rx="10" fill="#0b2746"/>
+  </g>
+</svg>

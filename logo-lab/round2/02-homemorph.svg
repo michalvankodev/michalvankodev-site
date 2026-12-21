@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <style type="text/css">
+    #p02 .p02-line, #p02 .p02-glow { stroke-dasharray: 100; animation: p02-draw 1.2s cubic-bezier(.45,0,.55,1) .2s both; }
+    @keyframes p02-draw { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      #p02 * { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="p02-plate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2746"/>
+      <stop offset="0.5" stop-color="#281244"/>
+      <stop offset="1" stop-color="#500238"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0; 24 18; 0 0" dur="12s" repeatCount="indefinite" additive="sum"/>
+    </linearGradient>
+    <linearGradient id="p02-stroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#42a6f0"/>
+      <stop offset="1" stop-color="#f342ca"/>
+    </linearGradient>
+    <filter id="p02-blur12" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <g id="p02">
+    <rect x="12" y="12" width="488" height="488" rx="120" fill="url(#p02-plate)"/>
+    <path class="p02-glow" pathLength="100" fill="none" stroke="url(#p02-stroke)" stroke-width="44" stroke-linecap="round" stroke-linejoin="round" opacity="0.28" filter="url(#p02-blur12)"
+      d="M96 292 C140 226 196 226 244 258 C256 266 268 264 280 254 C296 240 310 230 330 222 C356 212 388 208 416 204">
+      <animate attributeName="d" begin="1.4s" dur="6.4s" repeatCount="indefinite"
+        keyTimes="0;0.2;0.45;0.65;1" keySplines="0 0 1 1;0.6 0 0.4 1;0 0 1 1;0.6 0 0.4 1" calcMode="spline"
+        values="M96 292 C140 226 196 226 244 258 C256 266 268 264 280 254 C296 240 310 230 330 222 C356 212 388 208 416 204;
+                M96 292 C140 226 196 226 244 258 C256 266 268 264 280 254 C296 240 310 230 330 222 C356 212 388 208 416 204;
+                M96 356 C96 356 96 240 96 240 C96 240 256 300 256 300 C256 300 416 240 416 240 C416 240 416 356 416 356;
+                M96 356 C96 356 96 240 96 240 C96 240 256 300 256 300 C256 300 416 240 416 240 C416 240 416 356 416 356;
+                M96 292 C140 226 196 226 244 258 C256 266 268 264 280 254 C296 240 310 230 330 222 C356 212 388 208 416 204"/>
+    </path>
+    <path class="p02-line" pathLength="100" fill="none" stroke="url(#p02-stroke)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"
+      d="M96 292 C140 226 196 226 244 258 C256 266 268 264 280 254 C296 240 310 230 330 222 C356 212 388 208 416 204">
+      <animate attributeName="d" begin="1.4s" dur="6.4s" repeatCount="indefinite"
+        keyTimes="0;0.2;0.45;0.65;1" keySplines="0 0 1 1;0.6 0 0.4 1;0 0 1 1;0.6 0 0.4 1" calcMode="spline"
+        values="M96 292 C140 226 196 226 244 258 C256 266 268 264 280 254 C296 240 310 230 330 222 C356 212 388 208 416 204;
+                M96 292 C140 226 196 226 244 258 C256 266 268 264 280 254 C296 240 310 230 330 222 C356 212 388 208 416 204;
+                M96 356 C96 356 96 240 96 240 C96 240 256 300 256 300 C256 300 416 240 416 240 C416 240 416 356 416 356;
+                M96 356 C96 356 96 240 96 240 C96 240 256 300 256 300 C256 300 416 240 416 240 C416 240 416 356 416 356;
+                M96 292 C140 226 196 226 244 258 C256 266 268 264 280 254 C296 240 310 230 330 222 C356 212 388 208 416 204"/>
+    </path>
+  </g>
+</svg>

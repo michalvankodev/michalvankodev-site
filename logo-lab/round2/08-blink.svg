@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <style type="text/css">
+    #p08 .p08-unit { transform-box: fill-box; transform-origin: right center; animation: p08-pop .6s cubic-bezier(.34,1.4,.64,1) both, p08-cycle 7.2s linear .8s infinite; }
+    #p08 .p08-glow { animation: p08-breathe 2.4s ease-in-out infinite; }
+    @keyframes p08-pop { from { transform: scale(.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+    @keyframes p08-breathe { 0%, 100% { opacity: .4; } 50% { opacity: .6; } }
+    @keyframes p08-cycle {
+      0%, 42% { transform: scaleX(1); }
+      44% { transform: scaleX(.85); }
+      46% { transform: scaleX(.6); }
+      48% { transform: scaleX(.35); }
+      49.5% { transform: scaleX(0); }
+      50.5% { transform: scaleX(0); }
+      52% { transform: scaleX(.3); }
+      54% { transform: scaleX(.55); }
+      56% { transform: scaleX(.8); }
+      57.5% { transform: scaleX(1); }
+      59% { transform: scale(1, 1.05); }
+      61% { transform: scale(1, 1); }
+      75% { transform: scaleX(1); opacity: 1; }
+      76% { transform: scaleX(1); opacity: .25; }
+      77.2% { transform: scaleX(1); opacity: 1; }
+      78.5% { transform: scaleX(1); opacity: .25; }
+      79.7%, 100% { transform: scaleX(1); opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #p08 * { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="p08-blockfill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#42a6f0"/>
+      <stop offset="1" stop-color="#1789e0"/>
+    </linearGradient>
+    <radialGradient id="p08-vign" cx="0.5" cy="0.42" r="0.85">
+      <stop offset="0" stop-color="#101728"/>
+      <stop offset="1" stop-color="#070a12"/>
+    </radialGradient>
+    <filter id="p08-b18" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <g id="p08">
+    <rect x="12" y="12" width="488" height="488" rx="120" fill="url(#p08-vign)"/>
+    <g class="p08-unit">
+      <rect class="p08-glow" x="106" y="76" width="300" height="350" rx="36" fill="#42a6f0" filter="url(#p08-b18)"/>
+      <rect x="106" y="76" width="300" height="350" rx="36" fill="url(#p08-blockfill)"/>
+    </g>
+    <rect x="96" y="452" width="320" height="10" rx="5" fill="#82c3f7" opacity="0.8"/>
+  </g>
+</svg>

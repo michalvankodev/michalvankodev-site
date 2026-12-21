@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <style type="text/css">
+    #p05 .p05-plate { animation: p05-sky 12s linear infinite; }
+    #p05 .p05-ridge { stroke-dasharray: 100; animation: p05-draw 1.4s cubic-bezier(.45,0,.55,1) .4s both; }
+    #p05 .p05-horizon { stroke-dasharray: 100; animation: p05-draw .9s ease-out both; }
+    #p05 .p05-sun { offset-path: path("M110 290 Q256 -40 402 290"); offset-rotate: 0deg; animation: p05-sun 12s linear infinite, p05-appear 1s ease 1.6s both; }
+    #p05 .p05-star { animation: p05-star 12s linear infinite; opacity: 0; }
+    @keyframes p05-draw { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    @keyframes p05-appear { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes p05-sun { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+    @keyframes p05-sky {
+      0%, 40% { fill: #f8fbff; }
+      60% { fill: #eef2fa; }
+      78% { fill: #e2e9f4; }
+      90% { fill: #e6e9f2; }
+      100% { fill: #f8fbff; }
+    }
+    @keyframes p05-star {
+      0%, 48% { opacity: 0; }
+      60%, 80% { opacity: .55; }
+      94%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #p05 * { animation: none !important; }
+      #p05 .p05-plate { fill: #f8fbff; }
+    }
+  </style>
+  <defs>
+    <radialGradient id="p05-sunfill" cx="0.4" cy="0.35" r="0.9">
+      <stop offset="0" stop-color="#f0a020"/>
+      <stop offset="1" stop-color="#f342ca"/>
+    </radialGradient>
+  </defs>
+  <g id="p05">
+    <rect class="p05-plate" x="12" y="12" width="488" height="488" rx="120" fill="#f8fbff"/>
+    <g fill="#1789e0">
+      <circle class="p05-star" cx="300" cy="88" r="2.5"/>
+      <circle class="p05-star" cx="396" cy="96" r="2"/>
+      <circle class="p05-star" cx="336" cy="62" r="2.5"/>
+    </g>
+    <line class="p05-horizon" pathLength="100" x1="80" y1="372" x2="432" y2="372" stroke="#82c3f7" stroke-width="8" stroke-linecap="round"/>
+    <path class="p05-ridge" pathLength="100" d="M96 372 L196 176 L256 286 L352 120 L416 372" fill="none" stroke="#0b2746" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <g class="p05-sun">
+      <circle r="26" fill="url(#p05-sunfill)"/>
+      <circle r="38" fill="#f0a020" opacity="0.18"/>
+    </g>
+  </g>
+</svg>

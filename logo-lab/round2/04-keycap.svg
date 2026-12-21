@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <style type="text/css">
+    #p04 .p04-cap { animation: p04-drop .7s cubic-bezier(.34,1.3,.64,1) both, p04-press 4s ease-in-out .9s infinite; }
+    #p04 .p04-shadow { animation: p04-shadow 4s ease-in-out .9s infinite; }
+    #p04 .p04-ripple { transform-box: fill-box; transform-origin: center; animation: p04-ripple 4s ease-out .9s infinite; opacity: 0; }
+    #p04 .p04-legend { animation: p04-flash 4s linear .9s infinite; }
+    @keyframes p04-drop { from { transform: translateY(-46px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+    @keyframes p04-press {
+      0%, 16% { transform: translateY(0) scale(1,1); }
+      19% { transform: translateY(14px) scale(1.01,.985); }
+      21.5% { transform: translateY(14px) scale(1.01,.985); }
+      25% { transform: translateY(-7px) scale(.995,1.01); }
+      28%, 100% { transform: translateY(0) scale(1,1); }
+    }
+    @keyframes p04-shadow {
+      0%, 16% { transform: scale(1); opacity: .12; }
+      19%, 21.5% { transform: scale(.86); opacity: .2; }
+      25% { transform: scale(1.05); opacity: .1; }
+      28%, 100% { transform: scale(1); opacity: .12; }
+    }
+    @keyframes p04-ripple {
+      0%, 19% { transform: scale(.72); opacity: 0; }
+      21% { opacity: .35; }
+      31% { transform: scale(1.3); opacity: 0; }
+      100% { transform: scale(1.3); opacity: 0; }
+    }
+    @keyframes p04-flash {
+      0%, 19% { stroke: #1789e0; }
+      21%, 26% { stroke: #f342ca; }
+      30%, 100% { stroke: #1789e0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #p04 * { animation: none !important; }
+      #p04 .p04-ripple { opacity: 0; }
+    }
+  </style>
+  <g id="p04">
+    <ellipse class="p04-shadow" cx="256" cy="402" rx="132" ry="14" fill="#0b2746" opacity="0.12"/>
+    <ellipse class="p04-ripple" cx="256" cy="398" rx="150" ry="20" fill="none" stroke="#42a6f0" stroke-width="4"/>
+    <g class="p04-cap">
+      <path d="M126 340 L386 340 L372 380 Q256 392 140 380 Z" fill="#bddefa" stroke="#82c3f7" stroke-width="3"/>
+      <rect x="116" y="180" width="280" height="160" rx="36" fill="#e1effd" stroke="#82c3f7" stroke-width="3"/>
+      <g class="p04-legend" fill="none" stroke="#1789e0" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M170 296 L170 240 L196 272 L222 240 L222 296"/>
+        <path d="M240 240 L254 296 L268 240"/>
+      </g>
+    </g>
+  </g>
+</svg>

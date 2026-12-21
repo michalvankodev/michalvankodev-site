@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <style type="text/css">
+    #p05 .p05-letter, #p05 .p05-glow { stroke-dasharray: 100; animation: p05-draw 1s cubic-bezier(.45,0,.55,1) .2s both; }
+    @keyframes p05-draw { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      #p05 * { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="p05-plateGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2746"/>
+      <stop offset="0.5" stop-color="#281244"/>
+      <stop offset="1" stop-color="#500238"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0; 26 18; 0 0" dur="12s" repeatCount="indefinite" additive="sum"/>
+    </linearGradient>
+    <linearGradient id="p05-strokeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#42a6f0"/>
+      <stop offset="1" stop-color="#f342ca"/>
+    </linearGradient>
+    <filter id="p05-blur10" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <g id="p05">
+    <rect x="12" y="12" width="488" height="488" rx="110" fill="url(#p05-plateGrad)"/>
+    <rect x="26" y="26" width="460" height="460" rx="96" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="2"/>
+    <path class="p05-glow" pathLength="100" fill="none" stroke="url(#p05-strokeGrad)" stroke-width="36" stroke-linecap="round" stroke-linejoin="round" opacity="0.3" filter="url(#p05-blur10)"
+      d="M150 360 L150 160 L256 300 L362 160 L362 360">
+      <animate attributeName="d" begin="1.2s" dur="7.2s" repeatCount="indefinite"
+        keyTimes="0;0.38;0.5;0.88;1" keySplines="0 0 1 1;0.6 0 0.4 1;0 0 1 1;0.6 0 0.4 1" calcMode="spline"
+        values="M150 360 L150 160 L256 300 L362 160 L362 360;
+                M150 360 L150 160 L256 300 L362 160 L362 360;
+                M150 160 L206 260 L256 360 L306 260 L362 160;
+                M150 160 L206 260 L256 360 L306 260 L362 160;
+                M150 360 L150 160 L256 300 L362 160 L362 360"/>
+    </path>
+    <path class="p05-letter" pathLength="100" fill="none" stroke="url(#p05-strokeGrad)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"
+      d="M150 360 L150 160 L256 300 L362 160 L362 360">
+      <animate attributeName="d" begin="1.2s" dur="7.2s" repeatCount="indefinite"
+        keyTimes="0;0.38;0.5;0.88;1" keySplines="0 0 1 1;0.6 0 0.4 1;0 0 1 1;0.6 0 0.4 1" calcMode="spline"
+        values="M150 360 L150 160 L256 300 L362 160 L362 360;
+                M150 360 L150 160 L256 300 L362 160 L362 360;
+                M150 160 L206 260 L256 360 L306 260 L362 160;
+                M150 160 L206 260 L256 360 L306 260 L362 160;
+                M150 360 L150 160 L256 300 L362 160 L362 360"/>
+    </path>
+  </g>
+</svg>

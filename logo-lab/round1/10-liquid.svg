@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <style type="text/css">
+    #p10 .p10-orbA { transform-box: view-box; transform-origin: center; animation: p10-spin 30s linear infinite; }
+    #p10 .p10-orbB { transform-box: view-box; transform-origin: center; animation: p10-spinr 41s linear infinite; }
+    #p10 .p10-m { transform-box: view-box; transform-origin: center; animation: p10-bob 5.5s ease-in-out infinite; }
+    #p10 .p10-drop { animation: p10-drop 6.5s ease-in 3s infinite; }
+    #p10 .p10-in { animation: p10-appear .7s ease both; }
+    @keyframes p10-appear { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes p10-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes p10-spinr { from { transform: rotate(0deg); } to { transform: rotate(-360deg); } }
+    @keyframes p10-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+    @keyframes p10-drop { 0% { opacity: 0; transform: translate(0,0); } 10% { opacity: .9; } 45% { opacity: .9; transform: translate(-6px,46px); } 70% { opacity: 0; transform: translate(-10px,70px); } 100% { opacity: 0; transform: translate(-10px,70px); } }
+    @media (prefers-reduced-motion: reduce) {
+      #p10 * { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <radialGradient id="p10-plate" cx="0.5" cy="0.45" r="0.85">
+      <stop offset="0" stop-color="#281244"/>
+      <stop offset="1" stop-color="#12081f"/>
+    </radialGradient>
+    <linearGradient id="p10-gradA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5F2AA2"/><stop offset="1" stop-color="#f342ca"/>
+    </linearGradient>
+    <linearGradient id="p10-gradB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f342ca"/><stop offset="1" stop-color="#42a6f0"/>
+    </linearGradient>
+    <filter id="p10-b2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="p10-b1" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="1"/></filter>
+    <filter id="p10-shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.65"/></filter>
+    <clipPath id="p10-clip"><rect x="12" y="12" width="488" height="488" rx="110"/></clipPath>
+  </defs>
+  <g id="p10">
+    <rect x="12" y="12" width="488" height="488" rx="110" fill="url(#p10-plate)"/>
+    <g clip-path="url(#p10-clip)">
+      <g class="p10-in">
+        <g class="p10-orbA" opacity="0.55">
+          <path fill="url(#p10-gradA)" filter="url(#p10-b2)"
+            d="M256 92 C 356 92 428 164 428 258 C 428 352 350 424 254 424 C 158 424 88 350 88 256 C 88 162 156 92 256 92 Z">
+            <animate attributeName="d" dur="9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.33;0.66;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"
+              values="M256 92 C 356 92 428 164 428 258 C 428 352 350 424 254 424 C 158 424 88 350 88 256 C 88 162 156 92 256 92 Z;
+                      M242 100 C 350 84 436 180 420 270 C 404 360 344 436 244 416 C 150 398 76 344 92 250 C 108 156 148 114 242 100 Z;
+                      M270 96 C 344 100 414 158 416 262 C 418 360 330 404 240 420 C 152 436 96 352 92 262 C 88 168 196 92 270 96 Z;
+                      M256 92 C 356 92 428 164 428 258 C 428 352 350 424 254 424 C 158 424 88 350 88 256 C 88 162 156 92 256 92 Z"/>
+          </path>
+        </g>
+        <g class="p10-orbB" opacity="0.45">
+          <path fill="url(#p10-gradB)" filter="url(#p10-b2)"
+            d="M320 70 C 384 74 436 128 432 190 C 428 252 372 296 308 288 C 244 280 204 224 212 160 C 220 96 260 66 320 70 Z">
+            <animate attributeName="d" dur="13s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.33;0.66;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"
+              values="M320 70 C 384 74 436 128 432 190 C 428 252 372 296 308 288 C 244 280 204 224 212 160 C 220 96 260 66 320 70 Z;
+                      M330 76 C 380 60 444 116 436 180 C 428 244 380 280 316 292 C 252 302 196 250 204 176 C 212 108 276 90 330 76 Z;
+                      M314 64 C 396 84 430 140 426 200 C 422 258 356 292 300 282 C 240 272 208 216 216 156 C 224 100 240 48 314 64 Z;
+                      M320 70 C 384 74 436 128 432 190 C 428 252 372 296 308 288 C 244 280 204 224 212 160 C 220 96 260 66 320 70 Z"/>
+          </path>
+        </g>
+        <g class="p10-m">
+          <path d="M347.694 326.566H360V235.186C360 203.566 340.791 185 310.176 185C290.066 185 270.257 193.413 256.15 208.208C248.046 193.123 232.739 185 212.629 185C194.62 185 177.212 191.382 163.405 202.696L161.004 187.031H152V326.566H164.306V212.269C176.912 201.535 193.12 195.153 209.628 195.153C234.84 195.153 249.847 210.528 249.847 236.927V326.566H262.153V235.186C262.153 227.934 261.253 221.262 259.152 215.46C272.058 202.696 289.466 195.153 307.175 195.153C332.687 195.153 347.694 210.528 347.694 236.927V326.566Z" fill="#ffffff" filter="url(#p10-shadow)"/>
+        </g>
+        <g class="p10-drop"><circle cx="330" cy="150" r="7" fill="#f342ca" filter="url(#p10-b1)"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

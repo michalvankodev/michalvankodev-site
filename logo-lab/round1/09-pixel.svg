@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <style type="text/css">
+    #p09 .p09-cell { transform-box: fill-box; transform-origin: center; fill: #42a6f0; animation: p09-pop .5s steps(2, end) both, p09-pulse 4.2s linear infinite; }
+    #p09 .p09-deadcell { animation: p09-pop .5s steps(2, end) both, p09-pulse 4.2s linear infinite, p09-dead 5s steps(1, end) infinite 2s; }
+    #p09 .p09-mcells { filter: drop-shadow(0 0 10px rgba(66,166,240,0.45)); }
+    #p09 .p09-scan { animation: p09-sweep 4.2s linear infinite; }
+    #p09 .p09-in { animation: p09-appear .5s ease both; }
+    @keyframes p09-appear { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes p09-pop { 0% { transform: scale(0); fill: #82c3f7; } 60% { transform: scale(1.15); fill: #82c3f7; } 100% { transform: scale(1); fill: #42a6f0; } }
+    @keyframes p09-pulse { 0% { fill: #42a6f0; } 3% { fill: #82c3f7; } 6% { fill: #42a6f0; } 100% { fill: #42a6f0; } }
+    @keyframes p09-dead { 0% { fill: #42a6f0; } 90% { fill: #42a6f0; } 90.5% { fill: #f342ca; } 93% { fill: #f342ca; } 93.5% { fill: #42a6f0; } 100% { fill: #42a6f0; } }
+    @keyframes p09-sweep { from { transform: translateY(56px); } to { transform: translateY(452px); } }
+    @media (prefers-reduced-motion: reduce) {
+      #p09 * { animation: none !important; }
+      #p09 .p09-scangroup { opacity: 0; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="p09-wash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f342ca" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#f342ca" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="p09-screenclip"><rect x="54" y="54" width="404" height="404" rx="40"/></clipPath>
+  </defs>
+  <g id="p09">
+    <rect x="12" y="12" width="488" height="488" rx="110" fill="#0c0f12"/>
+    <g class="p09-in">
+      <rect x="54" y="54" width="404" height="404" rx="40" fill="#101418" stroke="#1d2530" stroke-width="3"/>
+      <g clip-path="url(#p09-screenclip)">
+        <g class="p09-scangroup">
+          <g class="p09-scan">
+            <rect x="56" y="0" width="400" height="3" fill="#f342ca" opacity="0.85"/>
+            <rect x="56" y="3" width="400" height="54" fill="url(#p09-wash)"/>
+          </g>
+        </g>
+        <g>
+          <rect x="109" y="109" width="24" height="24" rx="6" fill="#1d2530"/><rect x="349" y="109" width="24" height="24" rx="6" fill="#1d2530"/>
+          <rect x="199" y="379" width="24" height="24" rx="6" fill="#1d2530"/><rect x="409" y="199" width="24" height="24" rx="6" fill="#1d2530"/>
+          <rect x="169" y="409" width="24" height="24" rx="6" fill="#1d2530"/><rect x="289" y="79" width="24" height="24" rx="6" fill="#1d2530"/>
+          <rect x="109" y="319" width="24" height="24" rx="6" fill="#1d2530"/>
+        </g>
+        <g class="p09-mcells">
+          <g>
+            <rect class="p09-cell" style="animation-delay:.05s,1.2s" x="139" y="169" width="24" height="24" rx="6"/>
+            <rect class="p09-cell" style="animation-delay:.22s,1.2s" x="229" y="169" width="24" height="24" rx="6"/>
+            <rect class="p09-cell" style="animation-delay:.10s,1.2s" x="319" y="169" width="24" height="24" rx="6"/>
+            <rect class="p09-cell" style="animation-delay:.30s,1.5s" x="139" y="199" width="24" height="24" rx="6"/>
+            <rect class="p09-cell" style="animation-delay:.12s,1.5s" x="169" y="199" width="24" height="24" rx="6"/>
+            <rect class="p09-cell" style="animation-delay:.40s,1.5s" x="199" y="199" width="24" height="24" rx="6"/>
+            <rect class="p09-cell" style="animation-delay:.05s,1.5s" x="229" y="199" width="24" height="24" rx="6"/>
+            <rect class="p09-cell" style="animation-delay:.28s,1.5s" x="259" y="199" width="24" height="24" rx="6"/>
+            <rect class="p09-cell" style="animation-delay:.44s,1.5s" x="289" y="199" width="24" height="24" rx="6"/>
+            <rect class="p09-cell" style="animation-delay:.18s,1.5s" x="319" y="199" width="24" height="24" rx="6"/>
+            <rect class="p09-cell" style="animation-delay:.15s,1.8s" x="139" y="229" width="24" height="24" rx="6"/>
+            <rect class="p09-cell" style="animation-delay:.35s,1.8s" x="229" y="229" width="24" height="24" rx="6"/>
+            <rect class="p09-cell" style="animation-delay:.08s,1.8s" x="319" y="229" width="24" height="24" rx="6"/>
+            <rect class="p09-cell" style="animation-delay:.25s,2.1s" x="139" y="259" width="24" height="24" rx="6"/>
+            <rect class="p09-cell" style="animation-delay:.48s,2.1s" x="229" y="259" width="24" height="24" rx="6"/>
+            <rect class="p09-cell" style="animation-delay:.14s,2.1s" x="319" y="259" width="24" height="24" rx="6"/>
+            <rect class="p09-cell" style="animation-delay:.38s,2.4s" x="139" y="289" width="24" height="24" rx="6"/>
+            <rect class="p09-cell" style="animation-delay:.20s,2.4s" x="229" y="289" width="24" height="24" rx="6"/>
+            <rect class="p09-cell" style="animation-delay:.32s,2.4s" x="319" y="289" width="24" height="24" rx="6"/>
+            <rect class="p09-cell" style="animation-delay:.09s,2.8s" x="139" y="319" width="24" height="24" rx="6"/>
+            <rect class="p09-cell" style="animation-delay:.42s,2.8s" x="229" y="319" width="24" height="24" rx="6"/>
+            <rect class="p09-deadcell" style="animation-delay:.27s,2.8s,2s" x="319" y="319" width="24" height="24" rx="6"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

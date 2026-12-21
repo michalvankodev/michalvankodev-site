@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <style type="text/css">
+    #p10 .p10-plate { animation: p10-appear .7s ease both; }
+    #p10 .p10-outer { stroke-dasharray: 100; animation: p10-draw 1.2s cubic-bezier(.45,0,.55,1) .3s both; }
+    #p10 .p10-inner { animation: p10-appear .8s ease 1s both, p10-pulse 8s ease-in-out 1.8s infinite; }
+    #p10 .p10-dot { offset-path: path("M460 380 L330 337 L330 240 A74 74 0 0 0 182 240 L182 337 L60 380 Q256 480 460 380"); offset-rotate: 0deg; animation: p10-commute 8s linear 1.8s infinite, p10-appear .4s ease 1.6s both; }
+    @keyframes p10-draw { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    @keyframes p10-appear { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes p10-pulse { 0%, 14% { opacity: .35; } 30%, 50% { opacity: .75; } 70%, 100% { opacity: .35; } }
+    @keyframes p10-commute {
+      0% { offset-distance: 0%; transform: scale(1); }
+      20% { transform: scale(.85); }
+      25% { transform: scale(.72); opacity: .9; }
+      55% { transform: scale(.72); opacity: .9; }
+      70% { transform: scale(.9); opacity: 1; }
+      85%, 100% { transform: scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #p10 * { animation: none !important; }
+      #p10 .p10-dot { opacity: 0; }
+    }
+  </style>
+  <defs>
+    <radialGradient id="p10-dusk" cx="0.5" cy="0.35" r="0.9">
+      <stop offset="0" stop-color="#1a1030"/>
+      <stop offset="1" stop-color="#0b2746"/>
+    </radialGradient>
+    <filter id="p10-halo" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <g id="p10">
+    <rect class="p10-plate" x="12" y="12" width="488" height="488" rx="120" fill="url(#p10-dusk)"/>
+    <path class="p10-outer" pathLength="100" d="M136 396 L136 240 A120 120 0 0 1 376 240 L376 396" fill="none" stroke="#e1effd" stroke-width="16" stroke-linecap="round"/>
+    <path class="p10-inner" d="M182 337 L182 240 A74 74 0 0 1 330 240 L330 337" fill="none" stroke="#82c3f7" stroke-width="10" stroke-linecap="round" opacity="0.5"/>
+    <g class="p10-dot">
+      <circle r="18" fill="#f342ca" opacity="0.5" filter="url(#p10-halo)"/>
+      <circle r="9" fill="#f342ca"/>
+    </g>
+  </g>
+</svg>

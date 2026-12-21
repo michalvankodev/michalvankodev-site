@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <style type="text/css">
+    #p08 .p08-in { animation: p08-appear .6s ease both; }
+    #p08 .p08-m { transform-box: view-box; transform-origin: center; animation: p08-pop .5s cubic-bezier(.34,1.4,.64,1) .3s both; }
+    #p08 .p08-rings { animation: p08-appear .8s ease .8s both; }
+    #p08 .p08-tw { animation: p08-tw 4s ease-in-out infinite; }
+    #p08 .p08-twB { animation: p08-tw 5.5s ease-in-out -2s infinite; }
+    #p08 .p08-twC { animation: p08-tw 3s ease-in-out -1s infinite; }
+    #p08 .p08-eA { offset-path: path("M56 256 a200 76 0 1 0 400 0 a200 76 0 1 0 -400 0"); offset-rotate: 0deg; animation: p08-orbit 8s linear infinite; }
+    #p08 .p08-eB { offset-path: path("M56 256 a200 76 0 1 0 400 0 a200 76 0 1 0 -400 0"); offset-rotate: 0deg; animation: p08-orbit 12.5s linear infinite reverse; }
+    #p08 .p08-trail { animation: p08-trail 8s linear infinite; }
+    @keyframes p08-appear { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes p08-pop { from { transform: scale(.9); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+    @keyframes p08-tw { 0%, 100% { opacity: .25; } 50% { opacity: .75; } }
+    @keyframes p08-orbit { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+    @keyframes p08-trail { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -911; } }
+    @media (prefers-reduced-motion: reduce) {
+      #p08 * { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <radialGradient id="p08-sky" cx="0.5" cy="0.42" r="0.85">
+      <stop offset="0" stop-color="#0d1530"/>
+      <stop offset="1" stop-color="#060a18"/>
+    </radialGradient>
+    <filter id="p08-b14" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="p08-b6" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+    <clipPath id="p08-clip"><rect x="12" y="12" width="488" height="488" rx="110"/></clipPath>
+  </defs>
+  <g id="p08">
+    <rect x="12" y="12" width="488" height="488" rx="110" fill="url(#p08-sky)"/>
+    <g clip-path="url(#p08-clip)">
+      <g class="p08-in">
+        <g fill="#cfe6ff">
+          <circle class="p08-tw" cx="84" cy="96" r="2"/><circle class="p08-twB" cx="150" cy="66" r="1.5"/><circle class="p08-twC" cx="240" cy="84" r="1.6"/>
+          <circle class="p08-twB" cx="330" cy="60" r="2"/><circle class="p08-twC" cx="416" cy="102" r="1.5"/><circle class="p08-tw" cx="452" cy="180" r="1.8"/>
+          <circle class="p08-twC" cx="60" cy="210" r="1.6"/><circle class="p08-twB" cx="48" cy="330" r="2"/><circle class="p08-tw" cx="118" cy="418" r="1.5"/>
+          <circle class="p08-twC" cx="212" cy="452" r="1.8"/><circle class="p08-twB" cx="318" cy="440" r="1.5"/><circle class="p08-tw" cx="404" cy="404" r="2"/>
+          <circle class="p08-twC" cx="456" cy="310" r="1.6"/><circle class="p08-twB" cx="430" cy="250" r="1.4"/>
+        </g>
+        <g stroke="#82c3f7" stroke-opacity="0.25" stroke-dasharray="2 6" stroke-width="1.5">
+          <line x1="170" y1="196" x2="120" y2="120"/><line x1="256" y1="192" x2="420" y2="150"/><line x1="345" y1="250" x2="456" y2="310"/>
+        </g>
+        <g class="p08-rings">
+          <g transform="rotate(-16 256 256)">
+            <path d="M56 256 a200 76 0 1 0 400 0 a200 76 0 1 0 -400 0" fill="none" stroke="#82c3f7" stroke-opacity="0.16" stroke-dasharray="3 7"/>
+            <path class="p08-trail" d="M56 256 a200 76 0 1 0 400 0 a200 76 0 1 0 -400 0" fill="none" stroke="#42a6f0" stroke-opacity="0.4" stroke-width="3" stroke-dasharray="50 861"/>
+            <g class="p08-eA"><circle r="11" fill="#42a6f0" opacity="0.5" filter="url(#p08-b6)"/><circle r="5" fill="#42a6f0"/></g>
+          </g>
+          <g transform="rotate(16 256 256)">
+            <path d="M56 256 a200 76 0 1 0 400 0 a200 76 0 1 0 -400 0" fill="none" stroke="#82c3f7" stroke-opacity="0.16" stroke-dasharray="3 7"/>
+            <g class="p08-eB"><circle r="9" fill="#f342ca" opacity="0.5" filter="url(#p08-b6)"/><circle r="4" fill="#f342ca"/></g>
+          </g>
+        </g>
+        <g class="p08-m">
+          <path d="M347.694 326.566H360V235.186C360 203.566 340.791 185 310.176 185C290.066 185 270.257 193.413 256.15 208.208C248.046 193.123 232.739 185 212.629 185C194.62 185 177.212 191.382 163.405 202.696L161.004 187.031H152V326.566H164.306V212.269C176.912 201.535 193.12 195.153 209.628 195.153C234.84 195.153 249.847 210.528 249.847 236.927V326.566H262.153V235.186C262.153 227.934 261.253 221.262 259.152 215.46C272.058 202.696 289.466 195.153 307.175 195.153C332.687 195.153 347.694 210.528 347.694 236.927V326.566Z" fill="#42a6f0" opacity="0.35" filter="url(#p08-b14)"/>
+          <path d="M347.694 326.566H360V235.186C360 203.566 340.791 185 310.176 185C290.066 185 270.257 193.413 256.15 208.208C248.046 193.123 232.739 185 212.629 185C194.62 185 177.212 191.382 163.405 202.696L161.004 187.031H152V326.566H164.306V212.269C176.912 201.535 193.12 195.153 209.628 195.153C234.84 195.153 249.847 210.528 249.847 236.927V326.566H262.153V235.186C262.153 227.934 261.253 221.262 259.152 215.46C272.058 202.696 289.466 195.153 307.175 195.153C332.687 195.153 347.694 210.528 347.694 236.927V326.566Z" fill="#e1effd"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

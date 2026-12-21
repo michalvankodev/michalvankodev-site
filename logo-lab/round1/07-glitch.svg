@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <style type="text/css">
+    #p07 .p07-ch1 { animation: p07-j1 2.4s steps(1, end) infinite; }
+    #p07 .p07-ch2 { animation: p07-j2 2.4s steps(1, end) infinite; }
+    #p07 .p07-ch3 { animation: p07-j3 2.4s steps(1, end) infinite; }
+    #p07 .p07-burst { animation: p07-burst 7s steps(1, end) infinite; }
+    #p07 .p07-tear { animation: p07-tear 3.2s steps(1, end) infinite; }
+    #p07 .p07-bar { animation: p07-bar 6s linear infinite; }
+    #p07 .p07-in { animation: p07-appear .6s ease both; }
+    @keyframes p07-appear { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes p07-j1 { 0%{transform:translate(0,0)} 8%{transform:translate(-3px,1px)} 17%{transform:translate(2px,-2px)} 25%{transform:translate(0,0)} 33%{transform:translate(-5px,0)} 42%{transform:translate(1px,2px)} 50%{transform:translate(0,0)} 58%{transform:translate(3px,-1px)} 67%{transform:translate(-2px,2px)} 75%{transform:translate(0,0)} 83%{transform:translate(4px,1px)} 92%{transform:translate(-3px,-1px)} 100%{transform:translate(0,0)} }
+    @keyframes p07-j2 { 0%{transform:translate(0,0)} 8%{transform:translate(3px,-1px)} 17%{transform:translate(-2px,2px)} 25%{transform:translate(0,0)} 33%{transform:translate(5px,1px)} 42%{transform:translate(-1px,-2px)} 50%{transform:translate(0,0)} 58%{transform:translate(-3px,1px)} 67%{transform:translate(2px,-2px)} 75%{transform:translate(0,0)} 83%{transform:translate(-4px,-1px)} 92%{transform:translate(3px,1px)} 100%{transform:translate(0,0)} }
+    @keyframes p07-j3 { 0%{transform:translate(0,0)} 8%{transform:translate(0,-3px)} 17%{transform:translate(0,1px)} 25%{transform:translate(0,0)} 33%{transform:translate(0,-4px)} 42%{transform:translate(0,3px)} 50%{transform:translate(0,0)} 58%{transform:translate(0,2px)} 67%{transform:translate(0,-2px)} 75%{transform:translate(0,0)} 83%{transform:translate(0,3px)} 92%{transform:translate(0,-3px)} 100%{transform:translate(0,0)} }
+    @keyframes p07-burst { 0%{transform:translate(0,0)} 97%{transform:translate(0,0)} 97.2%{transform:translate(-9px,0)} 98.4%{transform:translate(9px,0)} 99%{transform:translate(0,0)} 100%{transform:translate(0,0)} }
+    @keyframes p07-tear { 0%{transform:translateX(0)} 87.5%{transform:translateX(0)} 88%{transform:translateX(20px)} 91%{transform:translateX(20px)} 91.1%{transform:translateX(0)} 100%{transform:translateX(0)} }
+    @keyframes p07-bar { from { transform: translateY(12px); } to { transform: translateY(452px); } }
+    @media (prefers-reduced-motion: reduce) {
+      #p07 * { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <clipPath id="p07-plateclip"><rect x="12" y="12" width="488" height="488" rx="110"/></clipPath>
+    <clipPath id="p07-bandclip"><rect x="12" y="296" width="488" height="64"/></clipPath>
+    <pattern id="p07-scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="rgba(255,255,255,0.04)"/>
+    </pattern>
+  </defs>
+  <g id="p07">
+    <rect x="12" y="12" width="488" height="488" rx="110" fill="#101216"/>
+    <g clip-path="url(#p07-plateclip)">
+      <g class="p07-in">
+        <path d="M347.694 326.566H360V235.186C360 203.566 340.791 185 310.176 185C290.066 185 270.257 193.413 256.15 208.208C248.046 193.123 232.739 185 212.629 185C194.62 185 177.212 191.382 163.405 202.696L161.004 187.031H152V326.566H164.306V212.269C176.912 201.535 193.12 195.153 209.628 195.153C234.84 195.153 249.847 210.528 249.847 236.927V326.566H262.153V235.186C262.153 227.934 261.253 221.262 259.152 215.46C272.058 202.696 289.466 195.153 307.175 195.153C332.687 195.153 347.694 210.528 347.694 236.927V326.566Z" fill="#82c3f7" opacity="0.95"/>
+        <g class="p07-burst">
+          <g transform="translate(-7 0)"><g class="p07-ch1" style="mix-blend-mode:screen" opacity="0.5"><path d="M347.694 326.566H360V235.186C360 203.566 340.791 185 310.176 185C290.066 185 270.257 193.413 256.15 208.208C248.046 193.123 232.739 185 212.629 185C194.62 185 177.212 191.382 163.405 202.696L161.004 187.031H152V326.566H164.306V212.269C176.912 201.535 193.12 195.153 209.628 195.153C234.84 195.153 249.847 210.528 249.847 236.927V326.566H262.153V235.186C262.153 227.934 261.253 221.262 259.152 215.46C272.058 202.696 289.466 195.153 307.175 195.153C332.687 195.153 347.694 210.528 347.694 236.927V326.566Z" fill="#1789e0"/></g></g>
+          <g transform="translate(7 0)"><g class="p07-ch2" style="mix-blend-mode:screen" opacity="0.5"><path d="M347.694 326.566H360V235.186C360 203.566 340.791 185 310.176 185C290.066 185 270.257 193.413 256.15 208.208C248.046 193.123 232.739 185 212.629 185C194.62 185 177.212 191.382 163.405 202.696L161.004 187.031H152V326.566H164.306V212.269C176.912 201.535 193.12 195.153 209.628 195.153C234.84 195.153 249.847 210.528 249.847 236.927V326.566H262.153V235.186C262.153 227.934 261.253 221.262 259.152 215.46C272.058 202.696 289.466 195.153 307.175 195.153C332.687 195.153 347.694 210.528 347.694 236.927V326.566Z" fill="#f342ca"/></g></g>
+          <g transform="translate(0 5)"><g class="p07-ch3" style="mix-blend-mode:screen" opacity="0.5"><path d="M347.694 326.566H360V235.186C360 203.566 340.791 185 310.176 185C290.066 185 270.257 193.413 256.15 208.208C248.046 193.123 232.739 185 212.629 185C194.62 185 177.212 191.382 163.405 202.696L161.004 187.031H152V326.566H164.306V212.269C176.912 201.535 193.12 195.153 209.628 195.153C234.84 195.153 249.847 210.528 249.847 236.927V326.566H262.153V235.186C262.153 227.934 261.253 221.262 259.152 215.46C272.058 202.696 289.466 195.153 307.175 195.153C332.687 195.153 347.694 210.528 347.694 236.927V326.566Z" fill="#5F2AA2"/></g></g>
+        </g>
+        <g clip-path="url(#p07-bandclip)">
+          <g class="p07-tear"><path d="M347.694 326.566H360V235.186C360 203.566 340.791 185 310.176 185C290.066 185 270.257 193.413 256.15 208.208C248.046 193.123 232.739 185 212.629 185C194.62 185 177.212 191.382 163.405 202.696L161.004 187.031H152V326.566H164.306V212.269C176.912 201.535 193.12 195.153 209.628 195.153C234.84 195.153 249.847 210.528 249.847 236.927V326.566H262.153V235.186C262.153 227.934 261.253 221.262 259.152 215.46C272.058 202.696 289.466 195.153 307.175 195.153C332.687 195.153 347.694 210.528 347.694 236.927V326.566Z" fill="#9adcff"/></g>
+        </g>
+        <g class="p07-bar"><rect x="12" y="0" width="488" height="40" fill="rgba(255,255,255,0.03)"/></g>
+        <rect x="12" y="12" width="488" height="488" fill="url(#p07-scan)"/>
+      </g>
+    </g>
+  </g>
+</svg>

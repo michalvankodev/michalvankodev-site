@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <style type="text/css">
+    #p07 .p07-guide { animation: p07-appear .8s ease both, p07-dim 1s ease 2.9s both; }
+    #p07 .p07-circle { stroke-dasharray: 100; animation: p07-draw 1s cubic-bezier(.45,0,.55,1) .8s both; }
+    #p07 .p07-m { stroke-dasharray: 100; animation: p07-draw 1s cubic-bezier(.45,0,.55,1) 1.8s both; }
+    #p07 .p07-all { transform-box: view-box; transform-origin: center; animation: p07-tilt 6s ease-in-out 4s infinite alternate; }
+    #p07 .p07-band { animation: p07-sweep 5s linear 4s infinite; }
+    @keyframes p07-draw { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    @keyframes p07-appear { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes p07-dim { from { opacity: 1; } to { opacity: .12; } }
+    @keyframes p07-tilt { from { transform: rotate(-2deg); } to { transform: rotate(2deg); } }
+    @keyframes p07-sweep { from { transform: translateX(-330px); } to { transform: translateX(330px); } }
+    @media (prefers-reduced-motion: reduce) {
+      #p07 * { animation: none !important; }
+      #p07 .p07-guide { opacity: .12; }
+    }
+  </style>
+  <defs>
+    <clipPath id="p07-circular"><circle cx="256" cy="264" r="150"/></clipPath>
+    <filter id="p07-soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <g id="p07">
+    <g class="p07-all">
+      <circle cx="256" cy="264" r="150" fill="#ffffff" opacity="0.6"/>
+      <g clip-path="url(#p07-circular)">
+        <g class="p07-band">
+          <rect x="211" y="-190" width="90" height="600" fill="#ffffff" opacity="0.28" filter="url(#p07-soft)" transform="rotate(18 256 264)"/>
+        </g>
+      </g>
+      <g class="p07-guide" stroke="#82c3f7" stroke-width="2" stroke-dasharray="4 6" fill="none">
+        <line x1="256" y1="114" x2="256" y2="414"/>
+        <line x1="133" y1="290" x2="379" y2="290"/>
+        <path d="M103 148 A40 40 0 0 1 163 148"/>
+        <path d="M349 148 A40 40 0 0 1 409 148"/>
+        <path d="M126 174 L140 182 M126 182 L140 174"/>
+        <path d="M372 174 L386 182 M372 182 L386 174"/>
+      </g>
+      <circle class="p07-circle" pathLength="100" cx="256" cy="264" r="150" fill="none" stroke="#1789e0" stroke-width="8"/>
+      <path class="p07-m" pathLength="100" d="M133 350 L133 178 L256 290 L379 178 L379 350" fill="none" stroke="#0b2746" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
